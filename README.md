@@ -7,5 +7,5 @@ The focus was mainly to detect defects. The test cases are grouped into 2 sectio
 
 # Next Steps/ Improvements
 1. Enhance the tests by reading the test data from json/csv file
-2. Implement Cuccumber
+2. Implement Cucumber
 3. Integrate with ADO
