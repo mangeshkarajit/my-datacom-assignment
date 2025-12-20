@@ -1,4 +1,4 @@
-# Datacom Assignment - Playwright with Typsscript
+# Datacom Assignment - Playwright with Typescript
 
 ## Overview
 The focus was mainly to detect defects. The test cases are grouped into 2 sections:
